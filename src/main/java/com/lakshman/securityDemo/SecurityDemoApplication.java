@@ -12,7 +12,6 @@ public class SecurityDemoApplication {
 	public static void main(String[] args) {
 		SpringApplication.run(SecurityDemoApplication.class, args);
 		logger.info("This is from Main Spring Boot App.");
-//		System.out.println("This is from Main Spring Boot App.");
 	}
 
 }
